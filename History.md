@@ -10,6 +10,7 @@ A date is given where that version has a release.
 
 The build was first released for 26.3 (`+26.3` tags), then for 26.4 (`+26.4` tags), and now for 26.4.1 (`+26.4.1` tags).
 
+- `0.1.6.51+26.4.1` (2026-12-23): [turning off the blur behind screens](Main-Build-Host-API).
 - `0.1.6.50+26.4.1` (2026-12-20): the first release tagged for 26.4.1.
 - `0.1.6.49`: [also installs on 26.4.x](Builds).
 - `0.1.6.48+26.4` (2026-12-17): [fixes taken from the NoFigura 26.4.1 port](Builds).

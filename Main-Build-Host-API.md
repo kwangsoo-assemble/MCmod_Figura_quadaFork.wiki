@@ -61,6 +61,15 @@ Only the camera owner's avatar runs it, like `setPostEffect`.
   The vanilla `minecraft:blur` works too (uniform `Radius`).
 - With OneConfig and VanillaHUD, the HUD elements they draw again (hearts, hotbar and so on) are below the effect too (`0.1.6.29`).
 
+## Blur behind screens (`0.1.6.51`)
+
+`renderer:setScreenBlur(false)` turns off the vanilla blur behind screens (the pause menu, dialogs, options).
+
+- `true` or `nil` goes back to the vanilla option.
+- `renderer:shouldBlurScreen()` reads the value.
+- The dark background stays.
+- Only your own avatar changes your screen, and the blur comes back when the avatar is removed.
+
 ## Input blocking, forced sneaking and a camera type lock (`0.1.6.30`)
 
 Keys are not blocked.
