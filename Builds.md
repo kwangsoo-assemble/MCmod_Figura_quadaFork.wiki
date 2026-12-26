@@ -15,10 +15,10 @@ This page lists what differs on 26.4.1.
 | Minecraft | 26.4.1 (Fabric), installs on 26.4.x | 1.21.8 (Fabric) |
 | Loader | Fabric only | Fabric only (the Forge and NeoForge modules are excluded from the build) |
 | Java | 25 | 21 |
-| Mod version | `0.1.6.52+26.4.1` | `0.1.6.20` (latest release `v0.1.6.18`) |
+| Mod version | `0.1.6.53+26.4.1` | `0.1.6.20` (latest release `v0.1.6.18`) |
 | Based on | The `26.3` branch of [NoFigura](https://github.com/Stranik2504/NoFigura) (a 26.x port of Figura, up to `ce0017d2`, its Vulkan rendering included), with this fork's changes on top | A 1.21.8 port of Figura 0.1.5, plus the Figura 0.1.6 (MC 1.21.4) features ported over |
 | Companion plugins | `main` of both plugin repositories (Paper / Purpur 26.4.1): FiguraFSB `0.1.6.2+26.4.1`, FiguraController `0.2.3+26.4.1` | [MCplugin_FiguraFSB_quadaFork](https://github.com/kwangsoo-assemble/MCplugin_FiguraFSB_quadaFork) and [MCplugin_FiguraController](https://github.com/kwangsoo-assemble/MCplugin_FiguraController) (Paper / Purpur 1.21.8) |
-| Release tags | `v0.1.6.52+26.4.1`, "Latest" on `main` | tags without a suffix |
+| Release tags | `v0.1.6.53+26.4.1`, "Latest" on `main` | tags without a suffix |
 
 The fourth version number of the 26.4.1 build is its own release number.
 It is counted separately from the 1.21.8 build.
