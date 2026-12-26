@@ -10,6 +10,7 @@ A date is given where that version has a release.
 
 The build was first released for 26.3 (`+26.3` tags), then for 26.4 (`+26.4` tags), and now for 26.4.1 (`+26.4.1` tags).
 
+- `0.1.6.54+26.4.1` (2026-12-27): spears held on the hand item pivots (`RightItemPivot`, `LeftItemPivot`) now get the same motion as vanilla when stabbing and aiming, and `renderer:setVanillaItemMotion(false)` turns it off.
 - `0.1.6.53+26.4.1` (2026-12-26): fixed the game crashing when an avatar with the `SOLID` render type is on screen with shaders off and Improved Transparency on, and `SOLID` parts now sort with other translucent objects there.
 - `0.1.6.52+26.4.1` (2026-12-25): particles spawned by avatars no longer stay in memory after they die (with AsyncParticles, or after a dimension change).
 - `0.1.6.51+26.4.1` (2026-12-23): [turning off the blur behind screens](Main-Build-Host-API).

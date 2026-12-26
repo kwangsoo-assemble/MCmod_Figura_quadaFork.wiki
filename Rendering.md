@@ -80,6 +80,10 @@ Iris does not know Figura's render types, and draws them with a default pipeline
 
 `renderer:setHiddenItemPivotsHideVanilla(bool)` defaults to `false`, which is original Figura.
 
+Vanilla moves a spear on its own, apart from the arm, when it stabs or aims.
+On 26.4.1 the hand item pivots get that same motion (0.1.6.54).
+`renderer:setVanillaItemMotion(false)` turns it off for avatars whose own attack animation moves the item pivot.
+
 - When on, a hidden hand item pivot (itself or a parent `setVisible(false)`) also counts as "drawn by a pivot".
   So the vanilla held item is not drawn.
 - When off it is as before.
