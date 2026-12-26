@@ -38,7 +38,7 @@ Code: `parsers/BlockbenchParser2.java` and 5 more new files in `parsers/` (the o
 ## 11. Version number
 
 To avoid confusion with the official 0.1.6, the version adds a fourth number after the upstream version.
-For example `0.1.6.18`, with the jar `figura-0.1.6.18+1.21.8-fabric-mc.jar`.
+For example `0.1.6.20`, with the jar `figura-0.1.6.20+1.21.8-fabric-mc.jar`.
 The fourth number is this fork's own release number.
 Up to the third release it was a SemVer pre-release tag (`0.1.6-but-ai-edited.3`).
 
